@@ -14,11 +14,11 @@ Adds one custom item to the Shopping list (saved under Misc). Pro only.
 
 **You need**
 
-- Sisu Mate Pro. Free → "Sisu Mate Pro Required" dialog → Upgrade opens paywall
+- Sisu Mate Pro. on Free, tapping + offers the upgrade instead
 
-**What it does:** Opens dialog "Add Shopping Item": Item Name*, Quantity, Origin, Notes, Last Purchase Price.
+**What it does:** Opens "Add Shopping Item" where you enter the item name (required), quantity, origin, notes and last price paid.
 
-**What you'll see:** "Add Item" saves → snackbar "<name> added to shopping list". Empty name → "Item name is required".
+**What you'll see:** Tap "Add Item": a message confirms "&lt;name&gt; added to shopping list". With no name you are told "Item name is required".
 
 _Also searched as: shopping, spares, add, new item, fab, plus_
 
