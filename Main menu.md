@@ -16,7 +16,9 @@ The menu that slides in from the right on Home: settings, your account, data too
 **In here**
 
 - [[Main menu - About Sisu Mate]]
+- [[Main menu - Account (menu)]]
 - [[Main menu - Reset to factory]]
+- [[Main menu - Settings]]
 - [[Main menu - Sync conflicts]]
 - [[Main menu - Sync status]]
 - [[Main menu - Synchronise recipe counts]]

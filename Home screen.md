@@ -14,9 +14,11 @@ The main screen of Sisu Mate: a grid of module tiles, a passage readiness card a
 
 **In here**
 
+- [[Anchor Alarm]]
 - [[Checklists]]
 - [[Chef]]
 - [[Cocktails]]
+- [[Community library]]
 - [[Crew & Contacts]]
 - [[Documents]]
 - [[Main menu]]
@@ -24,11 +26,13 @@ The main screen of Sisu Mate: a grid of module tiles, a passage readiness card a
 - [[Inventory]]
 - [[Captain's Log]]
 - [[Maintenance]]
+- [[Polar]]
 - [[Passage readiness card]]
 - [[Rearrange Home tiles]]
 - [[Safety briefings]]
 - [[Shopping & Spares]]
 - [[Suggestions card]]
+- [[Weather]]
 
 _Also searched as: home, start, main, tiles, modules, dashboard_
 
