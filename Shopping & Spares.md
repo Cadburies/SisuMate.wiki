@@ -16,6 +16,14 @@ Your boat's shopping and spares list, grouped by category.
 **In here**
 
 - [[Shopping & Spares - Add shopping item]]
+- [[Shopping & Spares - Buy before passage]]
+- [[Shopping & Spares - Customs check]]
+- [[Shopping & Spares - Shopping item page]]
+- [[Shopping & Spares - Mark an item bought]]
+- [[Shopping & Spares - Shopping menu]]
+- [[Shopping & Spares - Plan a port run]]
+- [[Shopping & Spares - Item shop guide]]
+- [[Shopping & Spares - Sort the shopping list]]
 
 _Also searched as: shopping, spares, provisioning, buy, list, groceries_
 

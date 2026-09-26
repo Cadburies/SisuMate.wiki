@@ -14,9 +14,13 @@ The main screen of Sisu Mate: a grid of module tiles, a passage readiness card a
 
 **In here**
 
+- [[Checklists]]
 - [[Main menu]]
+- [[Captain's Log]]
+- [[Maintenance]]
 - [[Passage readiness card]]
 - [[Rearrange Home tiles]]
+- [[Safety briefings]]
 - [[Shopping & Spares]]
 - [[Suggestions card]]
 
