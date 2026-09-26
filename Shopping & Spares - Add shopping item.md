@@ -1,4 +1,4 @@
-[[Home]] › **Add shopping item**
+[[Home]] › [[Home screen]] › [[Shopping & Spares]] › **Add shopping item**
 
 > **Pro feature**
 

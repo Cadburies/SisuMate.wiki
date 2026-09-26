@@ -1,3 +1,5 @@
 **[[Home]]**
 
-  - [[Shopping - Add shopping item]]
+- [[Home screen]]
+- [[Shopping & Spares]]
+  - [[Shopping & Spares - Add shopping item]]
