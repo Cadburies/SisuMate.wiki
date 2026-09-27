@@ -206,6 +206,7 @@
     - [[First launch - Welcome tour - Next page]]
     - [[First launch - Welcome tour - Skip the tour]]
   - [[Everywhere - Ads (Free version)]]
+  - [[Everywhere - Barcode scanner]]
   - [[Everywhere - Checklist item page]]
     - [[Everywhere - Checklist item page - Change an item photo]]
     - [[Everywhere - Checklist item page - Complete from the item page]]
