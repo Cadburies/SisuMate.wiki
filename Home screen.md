@@ -23,6 +23,7 @@ The main screen of Sisu Mate: a grid of module tiles, a passage readiness card a
 - [[Documents]]
 - [[Main menu]]
 - [[Fuel & Water]]
+- [[Games]]
 - [[Inventory]]
 - [[Captain's Log]]
 - [[Maintenance]]
