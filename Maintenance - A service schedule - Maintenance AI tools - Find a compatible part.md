@@ -1,6 +1,6 @@
 [[Home]] › [[Home screen]] › [[Maintenance]] › [[Maintenance - A service schedule]] › [[Maintenance - A service schedule - Maintenance AI tools]] › **Find a compatible part**
 
-Asks the AI which part specs to look for and what kind of local supplier stocks them. Currently needs an AI key and a connection.
+Offline part-spec and supplier-type hints for a task. A city only names where to ask. Improve with AI is optional and does not check live stock.
 
 **Where:** "Find a compatible part near me" in the AI tools sheet; opens "AI: Find a compatible part".
 
@@ -12,15 +12,11 @@ Asks the AI which part specs to look for and what kind of local supplier stocks 
 4. Tap the **AI tools: Raw Water Pump Service** button.
 5. Tap **Find a compatible part near me**.
 
-**You need**
+**What it does:** Shows an offline part guide from the task text. A city can be detected or typed. Improve with AI is optional.
 
-- An internet connection
+**What you'll see:** "AI: Find a compatible part" is shown with an offline part guide.
 
-**What it does:** Sends the task to your AI provider and lists matching part specs and supplier types.
-
-**What you'll see:** "AI: Find a compatible part" is shown.
-
-_Also searched as: part, spare, sourcing, supplier, compatible, chandlery, ai_
+_Also searched as: part, spare, sourcing, supplier, compatible, chandlery, ai, offline_
 
 ---
 <sub>Generated from the Sisu Mate feature map. Edits made here are overwritten.</sub>

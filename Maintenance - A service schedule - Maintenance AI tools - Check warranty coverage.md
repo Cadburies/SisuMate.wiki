@@ -1,6 +1,6 @@
 [[Home]] › [[Home screen]] › [[Maintenance]] › [[Maintenance - A service schedule]] › [[Maintenance - A service schedule - Maintenance AI tools]] › **Check warranty coverage**
 
-Describe a failure and have the AI check it against your pasted warranty terms. Currently needs an AI key and a connection.
+Check a failure against warranty wording you paste. An offline keyword reading comes first. Improve with AI is optional.
 
 **Where:** "Check warranty coverage" in the AI tools sheet; opens "AI: Warranty check".
 
@@ -12,15 +12,11 @@ Describe a failure and have the AI check it against your pasted warranty terms. 
 4. Tap the **AI tools: Raw Water Pump Service** button.
 5. Tap **Check warranty coverage**.
 
-**You need**
+**What it does:** Paste the warranty excerpt, describe the failure, and tap Check offline. Improve with AI is optional.
 
-- An internet connection
+**What you'll see:** "AI: Warranty check" with a Check offline button is shown.
 
-**What it does:** Paste the warranty excerpt, describe the failure and tap Ask.
-
-**What you'll see:** "AI: Warranty check" with an Ask button is shown.
-
-_Also searched as: warranty, guarantee, claim, failure, coverage, ai_
+_Also searched as: warranty, guarantee, claim, failure, coverage, ai, offline_
 
 ---
 <sub>Generated from the Sisu Mate feature map. Edits made here are overwritten.</sub>

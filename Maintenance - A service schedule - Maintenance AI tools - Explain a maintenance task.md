@@ -1,6 +1,6 @@
 [[Home]] › [[Home screen]] › [[Maintenance]] › [[Maintenance - A service schedule]] › [[Maintenance - A service schedule - Maintenance AI tools]] › **Explain a maintenance task**
 
-Asks the AI to explain what a task involves and why it matters. Currently needs an AI key and a connection.
+Shows a bundled offline note on why a maintenance task matters. Improve with AI is optional when a key and a connection are available.
 
 **Where:** "Explain this task" in the AI tools sheet; opens "AI: &lt;task&gt;".
 
@@ -12,15 +12,11 @@ Asks the AI to explain what a task involves and why it matters. Currently needs 
 4. Tap the **AI tools: Raw Water Pump Service** button.
 5. Tap **Explain this task**.
 
-**You need**
+**What it does:** Opens an offline note for the task. Improve with AI sends only the title and description, and only if you ask.
 
-- An internet connection. without an AI key it says to add one in Settings
+**What you'll see:** "AI: Raw Water Pump Service" opens with an offline note about the impeller. Go to Settings appears only after Improve with AI when no key is set.
 
-**What it does:** Sends the task title and description to your AI provider and shows the answer.
-
-**What you'll see:** "AI: Raw Water Pump Service" opens; with no key it offers "Go to Settings".
-
-_Also searched as: explain, what is, why, ai, help, task_
+_Also searched as: explain, what is, why, ai, help, task, offline_
 
 ---
 <sub>Generated from the Sisu Mate feature map. Edits made here are overwritten.</sub>
