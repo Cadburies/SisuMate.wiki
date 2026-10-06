@@ -24,7 +24,9 @@ App and boat settings: account, active boat, AI keys, boat polar, theme, units, 
 - [[Main menu - Settings - Email and sharing]]
 - [[Main menu - Settings - Factory reset (Settings)]]
 - [[Main menu - Settings - Boat instruments and GPS]]
-- [[Main menu - Settings - Sign in by email link]]
+- [[Main menu - Settings - Privacy policy, terms and support]]
+- [[Main menu - Settings - Open-source licences]]
+- [[Main menu - Settings - Account in Settings]]
 - [[Main menu - Settings - Theme]]
 - [[Main menu - Settings - Units]]
 

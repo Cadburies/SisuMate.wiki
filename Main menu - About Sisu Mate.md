@@ -1,8 +1,8 @@
 [[Home]] › [[Home screen]] › [[Main menu]] › **About Sisu Mate**
 
-Shows the app version and where to find tutorials, privacy policy and terms.
+Shows the app version and licence, with buttons for the privacy policy and the open-source licences.
 
-**Where:** "About" row at the bottom of the menu; opens an "About Sisu Mate" dialog with a Close button.
+**Where:** "About" row at the bottom of the menu; opens an "About Sisu Mate" dialog with Privacy, Licences and Close buttons.
 
 **How to get there**
 
@@ -12,9 +12,9 @@ Shows the app version and where to find tutorials, privacy policy and terms.
 
 **What it does:** Opens the About dialog.
 
-**What you'll see:** "About Sisu Mate" with the version is shown.
+**What you'll see:** "About Sisu Mate" with the version and the Apache 2.0 licence line is shown.
 
-_Also searched as: about, version, info, help, youtube, privacy, terms_
+_Also searched as: about, version, info, help, youtube, privacy, terms, licence, license_
 
 ---
 <sub>Generated from the Sisu Mate feature map. Edits made here are overwritten.</sub>
