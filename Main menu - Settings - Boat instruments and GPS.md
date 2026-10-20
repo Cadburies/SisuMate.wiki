@@ -13,7 +13,7 @@ Set up the PredictWind DataHub, the YDWG-02 NMEA gateway and Home Assistant as p
 
 **What it does:** Enter or discover gateway addresses and test them; Anchor, Weather position and polar sampling use them.
 
-**What you'll see:** "PredictWind DataHub", "YDWG-02 (NMEA gateway)" and "Home Assistant" are shown.
+**What you'll see:** "PredictWind DataHub", "YDWG-02 (NMEA gateway)" and "Home Assistant" are shown. An internet DataHub address on plain http is labelled unencrypted. A Home Assistant address outside the boat network must use https.
 
 _Also searched as: instruments, gps, datahub, ydwg, nmea, home assistant, gateway_
 

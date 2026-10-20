@@ -1,6 +1,6 @@
 [[Home]] › [[Home screen]] › **Anchor Alarm**
 
-Watches the boat's position at anchor and sounds an alarm if it drags outside the swing circle; shows live instruments.
+Watches the boat's position at anchor and sounds an alarm if it drags outside the swing circle; shows live instruments. If the position can't be verified for 3 minutes (no fix, or a jump further than a boat can move), a slower, separate alert sounds.
 
 **Where:** "Anchor Alarm" with a Watch tab (chart, anchor controls, scope and radius) and an Info tab (position, wind, depth, SOG, COG).
 
