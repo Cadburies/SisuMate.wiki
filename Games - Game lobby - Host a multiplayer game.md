@@ -2,7 +2,7 @@
 
 Host a game on this phone: others on the same Wi-Fi can join, and you can add computer players with a skill level and style.
 
-**Where:** "Host Game" in the lobby; then a player list with "Add AI", Skill and Style chips, and Start.
+**Where:** "Host Game" in the lobby; then a 6-digit join code, a player list with "Add AI", Skill and Style chips, and Start.
 
 **How to get there**
 
@@ -15,7 +15,7 @@ Host a game on this phone: others on the same Wi-Fi can join, and you can add co
 
 **What it does:** Broadcasts the game on the local network; Start begins play once players have joined.
 
-**What you'll see:** The player list shows you as host, with "Add AI" and Start.
+**What you'll see:** The join code to read out to other players, and the player list showing you as host, with "Add AI" and Start.
 
 _Also searched as: host, start game, add ai, seats, skill, style_
 
